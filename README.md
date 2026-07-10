@@ -13,6 +13,12 @@ A versão completa do clássico jogo da cobrinha. O objetivo é comer a comida v
 * **Setas do Teclado**: Controlam a direção da cobrinha (Cima, Baixo, Esquerda, Direita).
 
 #### Como Executar:
+Se você estiver utilizando o **Poetry**, execute:
+```bash
+poetry run python snake.py
+```
+
+Caso contrário, execute normalmente:
 ```bash
 python snake.py
 ```
@@ -24,7 +30,12 @@ Este é o protótipo inicial (beta) que deu origem ao jogo da cobrinha. Nele, vo
 * **W, A, S, D**: Movem o quadrado branco pela tela.
 
 #### Como Executar:
-Navegue até a pasta da versão beta e execute:
+Se você estiver utilizando o **Poetry**, execute:
+```bash
+poetry run python beta_catch_the_red/CatchTheRed.py
+```
+
+Caso contrário, acesse a pasta da versão beta e execute:
 ```bash
 cd beta_catch_the_red
 python CatchTheRed.py
@@ -37,7 +48,14 @@ O protótipo possui suporte a música de fundo (`Saria.mp3`), desativada por pad
 
 ## 🛠️ Requisitos e Instalação
 
-Certifique-se de ter o Python 3 e o Pygame instalados:
+### Usando o Poetry (Recomendado)
+Para instalar as dependências localmente em uma virtualenv isolada, execute na pasta do projeto:
+```bash
+poetry install
+```
+
+### Usando Pip (Global)
+Caso prefira instalar globalmente no seu sistema:
 ```bash
 pip install pygame
 ```
